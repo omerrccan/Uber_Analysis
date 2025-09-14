@@ -1,0 +1,7 @@
+chart_studio
+folium
+matplotlib
+numpy
+pandas
+plotly
+seaborn
