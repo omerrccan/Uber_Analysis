@@ -1,9 +1,9 @@
-.
+```.
 ├── uber_analysis_user.ipynb
 ├── datasets/
 ├── requirements.txt
 └── README.md
-
+```
 ## How to run
 ### Option 1: Directly on system Python
 ```bash
